@@ -1,0 +1,8 @@
+[    3.2s] format dense, real, max bond dim 992, 497 Clifford gates, 1155 Pauli strings, max channels 52, cost 2.061e+13 flops
+[    6.2s] site 24/144 D=(653,654) channels 29 3.0s
+[   31.4s] site 48/144 D=(767,799) channels 43 28.2s
+[   65.5s] site 72/144 D=(734,734) channels 47 62.3s
+[   95.3s] site 96/144 D=(767,783) channels 48 92.1s
+[  117.2s] site 120/144 D=(702,654) channels 32 114.0s
+[  120.6s] site 144/144 D=(1,1) channels 2 117.4s
+{"valid": true, "level": "A", "milestone": "L3", "score": 43.572, "energy": -298.5649444564983, "max_bond_dim": 992, "records_version": "37f7a6c788c3", "message": "valid; E = -298.5649444565 (Pauli units, -0.77549336 per bond), max bond dimension 992, 497 Clifford gates; 120.6 s; using built-in records", "n_gates": 497, "max_channels": 52, "flops": 20613848062720.0}
